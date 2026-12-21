@@ -3,7 +3,7 @@ create conda environment --> conda create -n litellm_env python=3.11 -y
 activate conda environment --> conda activate env
 list all conda environments --> conda env list
 install packages from requirements.txt --> /home/tk-lpt-648/miniconda3/envs/litellm_env/bin/python3.11 -m pip install -r requirements.txt
-run main.py --> /home/tk-lpt-648/miniconda3/envs/env/bin/python3.11 main.py
+run main.py --> /home/tk-lpt-648/miniconda3/envs/litellm_env/bin/python3.11 main.py
 run main.ipynb --> Select kernal (env) in notebook and run cells
 
 ------------------------ UV Setup ------------------------------------
